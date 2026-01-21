@@ -62,8 +62,8 @@ def home():
     </head>
     <body>
         <div class="container">
-            <h1>System Online</h1>
-            <p>Deploy Status: <span class="status">SUCCESS [200 OK]</span></p>
+            <h1>КИРИЛЛ</h1>
+            <p>ПОШЁЛ НАХУЙ || <span class="status">КИРИЛЛ, РИЛ, ПОШЁЛ НАХУЙ</span></p>
             
             <div class="fact-box">
                 "{{ fact }}"
@@ -75,7 +75,7 @@ def home():
     </html>
     """
     # Рендерим шаблон, вставляя в него факт и время
-    return render_template_string(html_code, fact=fact, uptime=uptime_str)
+    return render_template_string(html_code, fact="Сегодня Кирилл пошёл нахуй 🤘🏿", uptime=uptime_str)
 
 if __name__ == '__main__':
     # Важно: host='0.0.0.0' делает сервер доступным из интернета
